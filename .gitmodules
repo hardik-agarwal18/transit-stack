@@ -1,0 +1,12 @@
+[submodule "upstream/vehicle-positions"]
+	path = upstream/vehicle-positions
+	url = https://github.com/OneBusAway/vehicle-positions.git
+[submodule "upstream/maglev"]
+	path = upstream/maglev
+	url = https://github.com/OneBusAway/maglev.git
+[submodule "upstream/watchdog"]
+	path = upstream/watchdog
+	url = https://github.com/OneBusAway/watchdog.git
+[submodule "upstream/maglev-validator"]
+	path = upstream/maglev-validator
+	url = https://github.com/OneBusAway/maglev-validator.git
