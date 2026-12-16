@@ -1,0 +1,37 @@
+services:
+  maglev:
+    build:
+      context: ../../upstream/maglev
+      dockerfile: Dockerfile
+
+    image: transit-stack-maglev:dev
+    container_name: transit-stack-maglev
+
+    ports:
+      - "4000:4000"
+
+    volumes:
+      - ../config/maglev/transit-stack.docker.json:/app/config.json:ro
+
+      - maglev-data:/app/data
+
+      - ../../data/demo-school/dhanbad-school-demo-gtfs.zip:/app/gtfs/dhanbad-school-demo-gtfs.zip:ro
+
+    environment:
+      TZ: Asia/Kolkata
+      TMPDIR: /app/data
+
+    restart: unless-stopped
+
+    healthcheck:
+      test:
+        - CMD-SHELL
+        - wget -q -O /dev/null http://localhost:4000/healthz || exit 1
+      interval: 30s
+      timeout: 5s
+      retries: 3
+      start_period: 30s
+
+volumes:
+  maglev-data:
+    driver: local
