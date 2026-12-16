@@ -89,7 +89,7 @@ def main() -> None:
 
     write_csv(feed_dir / "agency.txt",
               ["agency_id", "agency_name", "agency_url", "agency_timezone", "agency_lang"],
-              [{"agency_id": "DHANBAD_DEMO", "agency_name": "Dhanbad School Demo (Fictional)",
+              [{"agency_id": "DHANBADDEMO", "agency_name": "Dhanbad School Demo (Fictional)",
                 "agency_url": "https://example.com/dhanbad-school-demo", "agency_timezone": "Asia/Kolkata",
                 "agency_lang": "en"}])
 
@@ -102,7 +102,7 @@ def main() -> None:
     for route in routes:
         route_rows.append({
             "route_id": route["route_id"],
-            "agency_id": "DHANBAD_DEMO",
+            "agency_id": "DHANBADDEMO",
             "route_short_name": route["route_short_name"],
             "route_long_name": route["route_long_name"],
             "route_type": 3,

@@ -29,3 +29,4 @@ Thumbs.db
 
 # Local runtime logs
 *.log
+/tools/gtfs-generator/feed/

@@ -19,7 +19,7 @@
   "gtfs-rt-feeds": [
     {
       "id": "dhanbad-school-demo",
-      "agency-ids": ["DHANBAD_DEMO"],
+      "agency-ids": ["DHANBADDEMO"],
       "trip-updates-url": "http://host.docker.internal:8081/gtfs-rt/trip-updates",
       "vehicle-positions-url": "http://host.docker.internal:8081/gtfs-rt/vehicle-positions",
       "service-alerts-url": "http://host.docker.internal:8081/gtfs-rt/service-alerts",
