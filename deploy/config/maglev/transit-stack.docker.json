@@ -10,16 +10,16 @@
 
   "gtfs-static-feeds": [
     {
-      "id": "dhanbad-school-demo",
-      "url": "/app/gtfs/dhanbad-school-demo-gtfs.zip",
+      "id": "bengaluru-gps-test",
+      "url": "/app/gtfs/bengaluru-gps-test-gtfs.zip",
       "enable-gtfs-tidy": false
     }
   ],
 
   "gtfs-rt-feeds": [
     {
-      "id": "dhanbad-school-demo",
-      "agency-ids": ["DHANBADDEMO"],
+      "id": "bengaluru-gps-test",
+      "agency-ids": ["BENGALURUDEMO"],
       "trip-updates-url": "http://host.docker.internal:8081/gtfs-rt/trip-updates",
       "vehicle-positions-url": "http://host.docker.internal:8081/gtfs-rt/vehicle-positions",
       "service-alerts-url": "http://host.docker.internal:8081/gtfs-rt/service-alerts",

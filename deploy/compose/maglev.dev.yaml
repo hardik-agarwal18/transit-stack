@@ -16,6 +16,7 @@ services:
       - maglev-data:/app/data
 
       - ../../data/demo-school/dhanbad-school-demo-gtfs.zip:/app/gtfs/dhanbad-school-demo-gtfs.zip:ro
+      - ../../data/demo-school/bengaluru-gps-test-gtfs.zip:/app/gtfs/bengaluru-gps-test-gtfs.zip:ro
 
     environment:
       TZ: Asia/Kolkata
