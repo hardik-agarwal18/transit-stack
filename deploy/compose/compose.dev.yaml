@@ -1,0 +1,23 @@
+name: transit-stack-dev
+
+services:
+  vp-postgres:
+    image: postgres:17-alpine
+    container_name: transit-stack-vp-postgres
+    restart: unless-stopped
+    environment:
+      POSTGRES_USER: ${VP_DB_USER:-postgres}
+      POSTGRES_PASSWORD: ${VP_DB_PASSWORD:?Copy .env.example to .env and set VP_DB_PASSWORD}
+      POSTGRES_DB: ${VP_DB_NAME:-vehicle_positions}
+    ports:
+      - "${VP_DB_HOST_PORT:-5433}:5432"
+    volumes:
+      - vp-postgres-data:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U ${VP_DB_USER:-postgres} -d ${VP_DB_NAME:-vehicle_positions}"]
+      interval: 5s
+      timeout: 3s
+      retries: 20
+
+volumes:
+  vp-postgres-data:

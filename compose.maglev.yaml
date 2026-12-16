@@ -1,0 +1,18 @@
+name: transit-stack-maglev
+
+services:
+  maglev:
+    build:
+      context: ./upstream/maglev
+      dockerfile: Dockerfile
+    container_name: transit-stack-maglev
+    restart: unless-stopped
+    ports:
+      - "127.0.0.1:${MAGLEV_PORT:-4000}:4000"
+    volumes:
+      - ./.local/maglev/config.docker.json:/app/config.json:ro
+      - ./data/demo-school:/feeds:ro
+      - maglev-data:/app/data
+
+volumes:
+  maglev-data:

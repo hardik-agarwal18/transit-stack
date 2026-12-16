@@ -1,0 +1,31 @@
+# Local secrets and environment
+.env
+.env.*
+!.env.example
+.local/
+
+# Go
+**/bin/
+**/coverage.out
+
+# Android / Gradle
+.gradle/
+**/.gradle/
+**/build/
+local.properties
+*.apk
+*.aab
+
+# Databases and generated local data
+*.db
+*.sqlite
+*.sqlite3
+
+# Editors / OS
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
+
+# Local runtime logs
+*.log
